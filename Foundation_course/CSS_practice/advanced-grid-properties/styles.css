@@ -1,29 +1,22 @@
-.grid-container {
-  resize: both; 
-  overflow: auto;
-  display: grid;
-  gap: 4px;
-  padding: 4px;
-  border: 1px solid grey;
-  background-color: skyblue;
-  grid-template-rows: repeat(2, 1fr);
-  grid-template-columns: repeat(2,2fr) repeat(3,1fr);
-  
+* {
+    box-sizing: border-box;
 }
 
-.grid-item {
-  background-color: #444;
-  text-align: center;
-  color: #ddd;
-  font-family: sans-serif;
-  font-size: 1.5rem;
-  padding: 12px;
+.container {
+    display: grid;
+    border: 2px dashed grey;
+    width: 800px;
+    height: 400px;
+    resize: both;
+    overflow: auto;
+    grid-template-columns: repeat(auto-fit, 100px);
 }
 
-p {
-  margin: 12px auto 24px;
+.box {
+    background-color: steelblue;
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+    text-align: center;
 }
 
-img {
-  height: 60px;
-}
